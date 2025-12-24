@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <title>Nassr Football Club</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {margin: 0; padding: 0; overflow-x: hidden; font-family: Arial, sans-serif;  background-color: black;color: #fcf8f8;}
+    .container {max-width: 1200px; margin: 0 auto; padding: 20px;}
+    .box {position: relative; width: 100vw; }
+    .box img {width: 100%;  height: auto; display: block; opacity: 0.5;}
+    .text {position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      background:none;
+      padding: 15px 25px;
+      text-align: center;
+      width: 90%;}
+    .text p {margin: 10px 0;  font-size: clamp(16px, 2.5vw, 40px);  white-space: nowrap;}
+    .text .small { font-size: clamp(16px, 2vw, 28px); }
+    .text .big { font-size: clamp(30px, 3vw, 40px); }
+    .btn { display: inline-block;
+      margin-top: 15px;     
+      padding: 10px 20px;
+      background-color: #ffcc00;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 618px;
+      transition: background 0.3s;}
+    .btn:hover { background-color: #ffaa00;}
+    .section {display: flex; flex-direction: row; align-items: center; justify-content: flex-start; gap: 20px; width: 100%; padding-right: 60px; padding-left: 140; margin: 30px 0;}
+    .section-text {order: 2; max-width:420px; text-align: right; flex-shrink: 0;}
+    .section-text h2 { font-size: 32px; margin-bottom: 15px; }
+    .section-text p { font-size: 18px; line-height: 1.6; }
+    .section-image { order: 1; flex-shrink: 0; }
+    .section-image img { width: 80%; border-radius: 10px; }
+   .smart-nav {list-style: none; display: flex; justify-content: center; gap: 15px; padding: 0; margin: 40px 0;}
+   .smart-nav a {text-decoration: none; background-color: #f3cc2f; color: black; padding: 10px 20px; border-radius: 8px; font-weight: bold; transition: 0.3s;}
+   .small-img {width: 5px; height: auto;}
+    @media (max-width: 768px) {
+      .section {flex-direction: column; text-align: center; padding-right: 0; gap: 20px;}
+      .section-text { max-width: 100%; text-align: center; } 
+      .section-image img { width: 90%; }}
+      .section-image img.small-img {width: 500px; max-width: 100%; height: auto; border-radius: 10px; margin-left: 100px;}
+ </style>
+</head>
+
+<body>
+  <div class="box">
+    <img src="images/fan.jpg" alt="نادي النصر">
+    <div class="text">
+      <p class="small">نحن نحتفل بتاريخنا العريق وإنجازاتنا الرياضية، ونفتح أبوابنا لعشاق كرة القدم</p>
+      <h1 class="big">مرحبًا بكم في نادي النصر السعودي</h1>
+      <a href="https://store.alnassr.sa"  class="btn">تسوق الآن</a>
+    </div>
+  </div>
+<ul class="smart-nav">
+    <li><a href="#history">تأسيس النادي</a></li>
+    <li><a href="#clup">إنجازات النادي</a></li>
+    <li><a href="#fans">جمهورنا</a></li>
+</ul>
+  <div class="container">
+  <div class="section" id="history">
+      <div class="section-text">
+        <h2>تأسيس النادي</h2>
+        <p>تأسس نادي النصر السعودي في الرياض عام 1955 (1375هـ) على يد الأخوين زيد وحسين الجبعاء، وبدأ كفريق حارة في منطقة العطايف ثم تطور ليصبح أحد أكبر الأندية في السعودية، ويُلقب بـ"العالمي" لمشاركته في كأس العالم للأندية 2000، واشتهر باللونين الأصفر والأزرق كرمزين للصحراء والمياه المحيطة بالجزيرة العربية. </p>
+      </div>
+      <div class="section-image">
+        <img src="images/alnassr.jpg" alt="تاريخ النصر" class="small-img">
+      </div>
+    </div>
+<div class="section" id="clup">
+    <div class="section-text">
+        <h2>إنجازات النادي</h2>
+        <p>يمتلك نادي النصر السعودي 48 بطولة رسمية، أبرزها 19 بطولة دوري بمختلف المسميات (حسب توثيق النادي الأخير) و 9 ألقاب لكأس الملك سابقاً و 3 ألقاب لكأس ولي العهد، بالإضافة إلى بطولات قارية وعربية مهمة مثل كأس الكؤوس الآسيوية، وكأس السوبر الآسيوي، والبطولة العربية للأندية، وبطولتي دوري أبطال الخليج، كما يمتلك بطولات إقليمية مثل دوري المنطقة الوسطى. </p>    
+    </div>
+    <div class="section-image">
+    <img src="images/cr7.jpg" alt="انجازات النادي" >
+    </div>
+</div>
+    <div class="section" id="fans">
+      <div class="section-text">
+        <h2>جمهورنا</h2>
+        <p>يمتلك نادي النصر قاعدة جماهيرية كبيرة وعاشقة، تسانده في كل مباراة وتساهم في دعم الفريق.</p>
+      </div>
+      <div class="section-image">
+        <img src="images/fans.jpg" alt="جمهور النصر">
+      </div>
+    </div>
+<h2>حليمة الكثيري - شيخة صلاح - حلا مهيب</h2>
+<h1>أولى/1</h1>
+  </div> 
+
+</body>
+</html>
